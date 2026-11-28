@@ -1,27 +1,29 @@
 {
-  "version": "0.1.7",
+  "version": "0.1.8",
   "fecha": "2026-11-28",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.7/",
+  "resumen": "La voz de Pollo en tu ordenador (sin internet), búsquedas desde tu equipo, tareas en segundo plano y la memoria de la conversación.",
+  "resumen_en": "Pollo's voice on your computer (offline), searches from your machine, background tasks and conversation memory.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.8/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.7.exe",
-      "bytes": 158452351
+      "nombre": "Pollo-Assistance-Setup-0.1.8.exe",
+      "bytes": 158471965
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.7-mac-arm64.zip",
-      "bytes": 169641811
+      "nombre": "Pollo-Assistance-0.1.8-mac-arm64.zip",
+      "bytes": 169664415
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.7-mac-x64.zip",
-      "bytes": 173842380
+      "nombre": "Pollo-Assistance-0.1.8-mac-x64.zip",
+      "bytes": 173864984
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.7-linux-x64.tar.gz",
-      "bytes": 165901053
+      "nombre": "Pollo-Assistance-0.1.8-linux-x64.tar.gz",
+      "bytes": 165925295
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.7-linux-amd64.deb",
-      "bytes": 140949432
+      "nombre": "Pollo-Assistance-0.1.8-linux-amd64.deb",
+      "bytes": 140984144
     }
   }
 }

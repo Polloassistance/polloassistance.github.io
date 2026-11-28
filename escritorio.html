@@ -60,6 +60,10 @@ a { color: inherit; }
 .volver:hover { color: var(--crema); border-color: rgba(255, 228, 190, .3); }
 
 /* ── El héroe: ocupa la pantalla entera ── */
+.novedades-linea { margin: 14px 0 0; max-width: 34em; font-size: .92rem; line-height: 1.5; color: var(--tinta-suave, rgba(60, 40, 20, .75)); padding-left: 14px; border-left: 3px solid #ff9800; animation: novEntra .6s ease-out both .4s; }
+.novedades-linea b { color: #e65100; }
+@keyframes novEntra { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .novedades-linea { animation: none; } }
 .heroe { position: relative; min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: center; gap: clamp(24px, 3.5vw, 56px); padding: 110px var(--lado) 80px; overflow: hidden; }
 .heroe::before { content: ""; position: absolute; width: 900px; height: 900px; right: -220px; top: 50%; transform: translateY(-50%); background: radial-gradient(closest-side, rgba(255, 152, 0, .22), rgba(255, 152, 0, 0)); pointer-events: none; }
 .texto { position: relative; max-width: 680px; }
@@ -253,6 +257,7 @@ a { color: inherit; }
             <span class="bajar-sub" id="bajarSub"></span>
             <div class="otros" id="otros"></div>
             <p class="chip" id="chip"></p>
+            <p class="novedades-linea" id="novedadesLinea" hidden></p>
         </div>
     </div>
 
@@ -420,14 +425,14 @@ a { color: inherit; }
 
     // ── Qué hay para descargar (lo escribe scripts/publicar-escritorio.js) ──
     var DEFECTO = {
-        version: '0.1.7',
-        base: 'https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.7/',
+        version: '0.1.8',
+        base: 'https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.8/',
         archivos: {
-            windows: { nombre: 'Pollo-Assistance-Setup-0.1.7.exe', bytes: 158452351 },
-            'mac-arm64': { nombre: 'Pollo-Assistance-0.1.7-mac-arm64.zip', bytes: 169641811 },
-            'mac-x64': { nombre: 'Pollo-Assistance-0.1.7-mac-x64.zip', bytes: 173842380 },
-            linux: { nombre: 'Pollo-Assistance-0.1.7-linux-x64.tar.gz', bytes: 165901053 },
-            'linux-deb': { nombre: 'Pollo-Assistance-0.1.7-linux-amd64.deb', bytes: 140949432 }
+            windows: { nombre: 'Pollo-Assistance-Setup-0.1.8.exe', bytes: 158471965 },
+            'mac-arm64': { nombre: 'Pollo-Assistance-0.1.8-mac-arm64.zip', bytes: 169664415 },
+            'mac-x64': { nombre: 'Pollo-Assistance-0.1.8-mac-x64.zip', bytes: 173864984 },
+            linux: { nombre: 'Pollo-Assistance-0.1.8-linux-x64.tar.gz', bytes: 165925295 },
+            'linux-deb': { nombre: 'Pollo-Assistance-0.1.8-linux-amd64.deb', bytes: 140984144 }
         }
     };
     var datos = DEFECTO;
@@ -661,7 +666,20 @@ a { color: inherit; }
     pintarBotones(); pintarSelector(); pintarPasos(false);
     if (sis.so === 'mac') adivinarChip(function () { pintarBotones(); pintarPasos(false); });
     fetch('descargas/escritorio.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (j) { if (j && j.archivos && j.base) { datos = j; pintarBotones(); pintarPasos(false); } }).catch(function () {});
+        .then(function (j) { if (j && j.archivos && j.base) { datos = j; pintarBotones(); pintarPasos(false); pintarNovedades(); } }).catch(function () {});
+
+    // 28/11/2026 — Lo nuevo de esta versión, en una línea bajo el botón (lo escribe scripts/publicar-escritorio.js en el json).
+    function pintarNovedades() {
+        var t = lang === 'en' ? datos.resumen_en : datos.resumen;
+        var caja = document.getElementById('novedadesLinea');
+        if (!caja || !t || typeof t !== 'string') return;
+        caja.textContent = '';
+        var b = document.createElement('b');
+        b.textContent = (lang === 'en' ? 'New in ' : 'Novedades de la ') + datos.version + ': ';
+        caja.appendChild(b);
+        caja.appendChild(document.createTextNode(t.slice(0, 260)));
+        caja.hidden = false;
+    }
 
     requestAnimationFrame(function () {
         document.getElementById('heroe').classList.add('listo');
