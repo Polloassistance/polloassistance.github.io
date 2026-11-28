@@ -1,29 +1,29 @@
 {
-  "version": "0.1.8",
+  "version": "0.1.9",
   "fecha": "2026-11-28",
-  "resumen": "La voz de Pollo en tu ordenador (sin internet), búsquedas desde tu equipo, tareas en segundo plano y la memoria de la conversación.",
-  "resumen_en": "Pollo's voice on your computer (offline), searches from your machine, background tasks and conversation memory.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.8/",
+  "resumen": "Las novedades ahora se ven en una ventana grande con vídeo, el panel de la derecha se ensancha a tu gusto, y Pollo crea PDF, Excel y presentaciones y habla con voz natural sin internet.",
+  "resumen_en": "What's new now shows in a large window with a video, the right panel resizes to your liking, and Pollo creates PDFs, Excel files and presentations and speaks with a natural offline voice.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.9/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.8.exe",
-      "bytes": 158471965
+      "nombre": "Pollo-Assistance-Setup-0.1.9.exe",
+      "bytes": 161011653
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.8-mac-arm64.zip",
-      "bytes": 169664415
+      "nombre": "Pollo-Assistance-0.1.9-mac-arm64.zip",
+      "bytes": 172213327
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.8-mac-x64.zip",
-      "bytes": 173864984
+      "nombre": "Pollo-Assistance-0.1.9-mac-x64.zip",
+      "bytes": 176413896
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.8-linux-x64.tar.gz",
-      "bytes": 165925295
+      "nombre": "Pollo-Assistance-0.1.9-linux-x64.tar.gz",
+      "bytes": 168468515
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.8-linux-amd64.deb",
-      "bytes": 140984144
+      "nombre": "Pollo-Assistance-0.1.9-linux-amd64.deb",
+      "bytes": 143371364
     }
   }
 }
