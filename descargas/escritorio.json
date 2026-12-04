@@ -1,29 +1,29 @@
 {
-  "version": "0.1.9",
-  "fecha": "2026-11-28",
+  "version": "0.1.10",
+  "fecha": "2026-12-04",
   "resumen": "Las novedades ahora se ven en una ventana grande con vídeo, el panel de la derecha se ensancha a tu gusto, y Pollo crea PDF, Excel y presentaciones y habla con voz natural sin internet.",
   "resumen_en": "What's new now shows in a large window with a video, the right panel resizes to your liking, and Pollo creates PDFs, Excel files and presentations and speaks with a natural offline voice.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.9/",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.10/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.9.exe",
-      "bytes": 161011653
+      "nombre": "Pollo-Assistance-Setup-0.1.10.exe",
+      "bytes": 161012286
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.9-mac-arm64.zip",
-      "bytes": 172213327
+      "nombre": "Pollo-Assistance-0.1.10-mac-arm64.zip",
+      "bytes": 172214302
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.9-mac-x64.zip",
-      "bytes": 176413896
+      "nombre": "Pollo-Assistance-0.1.10-mac-x64.zip",
+      "bytes": 176414871
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.9-linux-x64.tar.gz",
-      "bytes": 168468515
+      "nombre": "Pollo-Assistance-0.1.10-linux-x64.tar.gz",
+      "bytes": 168469605
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.9-linux-amd64.deb",
-      "bytes": 143371364
+      "nombre": "Pollo-Assistance-0.1.10-linux-amd64.deb",
+      "bytes": 143370180
     }
   }
 }
