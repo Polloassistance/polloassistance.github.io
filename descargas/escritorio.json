@@ -1,29 +1,29 @@
 {
-  "version": "0.1.11",
+  "version": "0.1.12",
   "fecha": "2026-12-06",
-  "resumen": "Pollo Utility 2.7 empieza a contestar antes: Razonamiento y Complejo cargan solo las herramientas básicas y aprenden el resto con las skills cuando hacen falta.",
-  "resumen_en": "Pollo Utility 2.7 starts answering sooner: Reasoning and Complex load only the basic tools and learn the rest from skills when needed.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.11/",
+  "resumen": "Ya puedes cambiar de idea al votar (cuenta el último voto) y elegir qué te ha gustado o qué ha fallado.",
+  "resumen_en": "You can now change your mind when voting (the last vote counts) and pick what you liked or what went wrong.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.12/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.11.exe",
-      "bytes": 161015425
+      "nombre": "Pollo-Assistance-Setup-0.1.12.exe",
+      "bytes": 161016162
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.11-mac-arm64.zip",
-      "bytes": 172216656
+      "nombre": "Pollo-Assistance-0.1.12-mac-arm64.zip",
+      "bytes": 172217209
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.11-mac-x64.zip",
-      "bytes": 176417225
+      "nombre": "Pollo-Assistance-0.1.12-mac-x64.zip",
+      "bytes": 176417778
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.11-linux-x64.tar.gz",
-      "bytes": 168470446
+      "nombre": "Pollo-Assistance-0.1.12-linux-x64.tar.gz",
+      "bytes": 168471194
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.11-linux-amd64.deb",
-      "bytes": 143371344
+      "nombre": "Pollo-Assistance-0.1.12-linux-amd64.deb",
+      "bytes": 143371568
     }
   }
 }
