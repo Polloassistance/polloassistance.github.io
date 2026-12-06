@@ -1,29 +1,29 @@
 {
-  "version": "0.1.10",
-  "fecha": "2026-12-04",
-  "resumen": "Las novedades ahora se ven en una ventana grande con vídeo, el panel de la derecha se ensancha a tu gusto, y Pollo crea PDF, Excel y presentaciones y habla con voz natural sin internet.",
-  "resumen_en": "What's new now shows in a large window with a video, the right panel resizes to your liking, and Pollo creates PDFs, Excel files and presentations and speaks with a natural offline voice.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.10/",
+  "version": "0.1.11",
+  "fecha": "2026-12-06",
+  "resumen": "Pollo Utility 2.7 empieza a contestar antes: Razonamiento y Complejo cargan solo las herramientas básicas y aprenden el resto con las skills cuando hacen falta.",
+  "resumen_en": "Pollo Utility 2.7 starts answering sooner: Reasoning and Complex load only the basic tools and learn the rest from skills when needed.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.11/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.10.exe",
-      "bytes": 161012286
+      "nombre": "Pollo-Assistance-Setup-0.1.11.exe",
+      "bytes": 161015425
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.10-mac-arm64.zip",
-      "bytes": 172214302
+      "nombre": "Pollo-Assistance-0.1.11-mac-arm64.zip",
+      "bytes": 172216656
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.10-mac-x64.zip",
-      "bytes": 176414871
+      "nombre": "Pollo-Assistance-0.1.11-mac-x64.zip",
+      "bytes": 176417225
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.10-linux-x64.tar.gz",
-      "bytes": 168469605
+      "nombre": "Pollo-Assistance-0.1.11-linux-x64.tar.gz",
+      "bytes": 168470446
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.10-linux-amd64.deb",
-      "bytes": 143370180
+      "nombre": "Pollo-Assistance-0.1.11-linux-amd64.deb",
+      "bytes": 143371344
     }
   }
 }
