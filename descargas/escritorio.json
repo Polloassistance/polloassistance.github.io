@@ -1,29 +1,29 @@
 {
-  "version": "0.1.14",
+  "version": "0.1.15",
   "fecha": "2026-12-07",
-  "resumen": "Pollo Utility 2.7 Razonamiento y Complejo ven tus imágenes ellos mismos, leen los PDF, Word y Excel de tu carpeta, y ya no se quedan en «voy a hacerlo».",
-  "resumen_en": "Pollo Utility 2.7 Reasoning and Complex now see your images themselves, read the PDF, Word and Excel files in your folder, and no longer stop at \"I am going to do it\".",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.14/",
+  "resumen": "Pollo Utility sabe mejor qué herramientas tiene en la app: ya no niega las que tiene ni intenta las que no (como la memoria entre chats, que es de la web), y Rápido recibe instrucciones más cortas y contesta antes.",
+  "resumen_en": "Pollo Utility knows better which tools it has in the app: it no longer denies the ones it has or tries the ones it lacks (such as memory across chats, which is web only), and Fast gets shorter instructions and answers sooner.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.15/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.14.exe",
-      "bytes": 161021128
+      "nombre": "Pollo-Assistance-Setup-0.1.15.exe",
+      "bytes": 161022408
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.14-mac-arm64.zip",
-      "bytes": 172223347
+      "nombre": "Pollo-Assistance-0.1.15-mac-arm64.zip",
+      "bytes": 172224403
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.14-mac-x64.zip",
-      "bytes": 176423916
+      "nombre": "Pollo-Assistance-0.1.15-mac-x64.zip",
+      "bytes": 176424972
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.14-linux-x64.tar.gz",
-      "bytes": 168480430
+      "nombre": "Pollo-Assistance-0.1.15-linux-x64.tar.gz",
+      "bytes": 168483571
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.14-linux-amd64.deb",
-      "bytes": 143374112
+      "nombre": "Pollo-Assistance-0.1.15-linux-amd64.deb",
+      "bytes": 143373816
     }
   }
 }
