@@ -1,29 +1,29 @@
 {
-  "version": "0.1.13",
-  "fecha": "2026-12-06",
-  "resumen": "Ya puedes cambiar de idea al votar (cuenta el último voto) y elegir qué te ha gustado o qué ha fallado.",
-  "resumen_en": "You can now change your mind when voting (the last vote counts) and pick what you liked or what went wrong.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.13/",
+  "version": "0.1.14",
+  "fecha": "2026-12-07",
+  "resumen": "Pollo Utility 2.7 Razonamiento y Complejo ven tus imágenes ellos mismos, leen los PDF, Word y Excel de tu carpeta, y ya no se quedan en «voy a hacerlo».",
+  "resumen_en": "Pollo Utility 2.7 Reasoning and Complex now see your images themselves, read the PDF, Word and Excel files in your folder, and no longer stop at \"I am going to do it\".",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.14/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.13.exe",
-      "bytes": 161015553
+      "nombre": "Pollo-Assistance-Setup-0.1.14.exe",
+      "bytes": 161021128
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.13-mac-arm64.zip",
-      "bytes": 172217311
+      "nombre": "Pollo-Assistance-0.1.14-mac-arm64.zip",
+      "bytes": 172223347
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.13-mac-x64.zip",
-      "bytes": 176417880
+      "nombre": "Pollo-Assistance-0.1.14-mac-x64.zip",
+      "bytes": 176423916
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.13-linux-x64.tar.gz",
-      "bytes": 168471481
+      "nombre": "Pollo-Assistance-0.1.14-linux-x64.tar.gz",
+      "bytes": 168480430
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.13-linux-amd64.deb",
-      "bytes": 143371772
+      "nombre": "Pollo-Assistance-0.1.14-linux-amd64.deb",
+      "bytes": 143374112
     }
   }
 }
