@@ -1,29 +1,29 @@
 {
-  "version": "0.1.16",
+  "version": "0.1.17",
   "fecha": "2026-12-09",
-  "resumen": "Para entrar hay que confirmar tener 14 años o más y aceptar las condiciones. Pollo sabe dónde está cada cosa de la app, el modo Privado usa un modelo que tengas instalado si falta el recomendado, y los permisos se piden una vez por archivo y avisan aunque la ventana esté detrás.",
-  "resumen_en": "To sign in you now confirm you are 14 or older and accept the terms. Pollo knows where everything in the app is, Private mode uses a model you have installed when the recommended one is missing, and permissions are asked once per file and notify you even when the window is in the background.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.16/",
+  "resumen": "Pollo Utility Rápido tiene calculadora y unas instrucciones nuevas, más cortas: acierta muchas más cuentas y se inventa menos datos. Los avisos fijos de la app ya no llevan números de teléfono.",
+  "resumen_en": "Pollo Utility Fast now has a calculator and new, shorter instructions: it gets many more calculations right and makes up fewer facts. The app's fixed notices no longer include phone numbers.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.17/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.16.exe",
-      "bytes": 161026867
+      "nombre": "Pollo-Assistance-Setup-0.1.17.exe",
+      "bytes": 161030004
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.16-mac-arm64.zip",
-      "bytes": 172231508
+      "nombre": "Pollo-Assistance-0.1.17-mac-arm64.zip",
+      "bytes": 172234901
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.16-mac-x64.zip",
-      "bytes": 176432077
+      "nombre": "Pollo-Assistance-0.1.17-mac-x64.zip",
+      "bytes": 176435470
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.16-linux-x64.tar.gz",
-      "bytes": 168486781
+      "nombre": "Pollo-Assistance-0.1.17-linux-x64.tar.gz",
+      "bytes": 168489241
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.16-linux-amd64.deb",
-      "bytes": 143365868
+      "nombre": "Pollo-Assistance-0.1.17-linux-amd64.deb",
+      "bytes": 143364772
     }
   }
 }
