@@ -1,29 +1,29 @@
 {
-  "version": "0.1.15",
-  "fecha": "2026-12-07",
-  "resumen": "Pollo Utility sabe mejor qué herramientas tiene en la app: ya no niega las que tiene ni intenta las que no (como la memoria entre chats, que es de la web), y Rápido recibe instrucciones más cortas y contesta antes.",
-  "resumen_en": "Pollo Utility knows better which tools it has in the app: it no longer denies the ones it has or tries the ones it lacks (such as memory across chats, which is web only), and Fast gets shorter instructions and answers sooner.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.15/",
+  "version": "0.1.16",
+  "fecha": "2026-12-09",
+  "resumen": "Para entrar hay que confirmar tener 14 años o más y aceptar las condiciones. Pollo sabe dónde está cada cosa de la app, ante un mensaje de crisis da el 024 y el 112, el modo Privado usa un modelo que tengas instalado si falta el recomendado, y los permisos se piden una vez por archivo y avisan aunque la ventana esté detrás.",
+  "resumen_en": "To sign in you now confirm you are 14 or older and accept the terms. Pollo knows where everything in the app is, answers a crisis message with the 024 and 112 helplines, Private mode uses a model you have installed when the recommended one is missing, and permissions are asked once per file and notify you even when the window is in the background.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.16/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.15.exe",
-      "bytes": 161022408
+      "nombre": "Pollo-Assistance-Setup-0.1.16.exe",
+      "bytes": 161026867
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.15-mac-arm64.zip",
-      "bytes": 172224403
+      "nombre": "Pollo-Assistance-0.1.16-mac-arm64.zip",
+      "bytes": 172231508
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.15-mac-x64.zip",
-      "bytes": 176424972
+      "nombre": "Pollo-Assistance-0.1.16-mac-x64.zip",
+      "bytes": 176432077
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.15-linux-x64.tar.gz",
-      "bytes": 168483571
+      "nombre": "Pollo-Assistance-0.1.16-linux-x64.tar.gz",
+      "bytes": 168486781
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.15-linux-amd64.deb",
-      "bytes": 143373816
+      "nombre": "Pollo-Assistance-0.1.16-linux-amd64.deb",
+      "bytes": 143365868
     }
   }
 }
