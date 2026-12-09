@@ -1,8 +1,8 @@
 {
   "version": "0.1.16",
   "fecha": "2026-12-09",
-  "resumen": "Para entrar hay que confirmar tener 14 años o más y aceptar las condiciones. Pollo sabe dónde está cada cosa de la app, ante un mensaje de crisis da el 024 y el 112, el modo Privado usa un modelo que tengas instalado si falta el recomendado, y los permisos se piden una vez por archivo y avisan aunque la ventana esté detrás.",
-  "resumen_en": "To sign in you now confirm you are 14 or older and accept the terms. Pollo knows where everything in the app is, answers a crisis message with the 024 and 112 helplines, Private mode uses a model you have installed when the recommended one is missing, and permissions are asked once per file and notify you even when the window is in the background.",
+  "resumen": "Para entrar hay que confirmar tener 14 años o más y aceptar las condiciones. Pollo sabe dónde está cada cosa de la app, el modo Privado usa un modelo que tengas instalado si falta el recomendado, y los permisos se piden una vez por archivo y avisan aunque la ventana esté detrás.",
+  "resumen_en": "To sign in you now confirm you are 14 or older and accept the terms. Pollo knows where everything in the app is, Private mode uses a model you have installed when the recommended one is missing, and permissions are asked once per file and notify you even when the window is in the background.",
   "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.16/",
   "archivos": {
     "windows": {
