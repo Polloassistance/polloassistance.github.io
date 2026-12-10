@@ -1,29 +1,29 @@
 {
-  "version": "0.1.17",
-  "fecha": "2026-12-09",
+  "version": "0.1.18",
+  "fecha": "2026-12-10",
   "resumen": "Pollo Utility Rápido tiene calculadora y unas instrucciones nuevas, más cortas: acierta muchas más cuentas y se inventa menos datos. Los avisos fijos de la app ya no llevan números de teléfono.",
   "resumen_en": "Pollo Utility Fast now has a calculator and new, shorter instructions: it gets many more calculations right and makes up fewer facts. The app's fixed notices no longer include phone numbers.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.17/",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.18/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.17.exe",
-      "bytes": 161030004
+      "nombre": "Pollo-Assistance-Setup-0.1.18.exe",
+      "bytes": 161030596
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.17-mac-arm64.zip",
-      "bytes": 172234901
+      "nombre": "Pollo-Assistance-0.1.18-mac-arm64.zip",
+      "bytes": 172235280
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.17-mac-x64.zip",
-      "bytes": 176435470
+      "nombre": "Pollo-Assistance-0.1.18-mac-x64.zip",
+      "bytes": 176435849
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.17-linux-x64.tar.gz",
-      "bytes": 168489241
+      "nombre": "Pollo-Assistance-0.1.18-linux-x64.tar.gz",
+      "bytes": 168489297
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.17-linux-amd64.deb",
-      "bytes": 143364772
+      "nombre": "Pollo-Assistance-0.1.18-linux-amd64.deb",
+      "bytes": 143364472
     }
   }
 }
