@@ -1,8 +1,8 @@
 {
   "version": "0.1.18",
   "fecha": "2026-12-10",
-  "resumen": "Pollo Utility Rápido tiene calculadora y unas instrucciones nuevas, más cortas: acierta muchas más cuentas y se inventa menos datos. Los avisos fijos de la app ya no llevan números de teléfono.",
-  "resumen_en": "Pollo Utility Fast now has a calculator and new, shorter instructions: it gets many more calculations right and makes up fewer facts. The app's fixed notices no longer include phone numbers.",
+  "resumen": "Pollo Utility Rápido ya no ejecuta por error los ejemplos de herramientas que escribe al explicarte lo que puede hacer.",
+  "resumen_en": "Pollo Utility Fast no longer runs by mistake the tool examples it writes when explaining what it can do.",
   "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.18/",
   "archivos": {
     "windows": {
