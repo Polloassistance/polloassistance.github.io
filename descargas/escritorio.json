@@ -1,29 +1,29 @@
 {
-  "version": "0.1.18",
-  "fecha": "2026-12-10",
-  "resumen": "Pollo Utility Rápido ya no ejecuta por error los ejemplos de herramientas que escribe al explicarte lo que puede hacer.",
-  "resumen_en": "Pollo Utility Fast no longer runs by mistake the tool examples it writes when explaining what it can do.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.18/",
+  "version": "0.1.19",
+  "fecha": "2026-12-11",
+  "resumen": "Los comandos que solo miran (la hora, esperar, listar archivos…) ya no te piden permiso. Lo que cambia algo, sí.",
+  "resumen_en": "Read-only commands (the time, waiting, listing files…) no longer ask for permission. Anything that changes something still does.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.19/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.18.exe",
-      "bytes": 161030596
+      "nombre": "Pollo-Assistance-Setup-0.1.19.exe",
+      "bytes": 161032391
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.18-mac-arm64.zip",
-      "bytes": 172235280
+      "nombre": "Pollo-Assistance-0.1.19-mac-arm64.zip",
+      "bytes": 172236897
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.18-mac-x64.zip",
-      "bytes": 176435849
+      "nombre": "Pollo-Assistance-0.1.19-mac-x64.zip",
+      "bytes": 176437466
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.18-linux-x64.tar.gz",
-      "bytes": 168489297
+      "nombre": "Pollo-Assistance-0.1.19-linux-x64.tar.gz",
+      "bytes": 168492939
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.18-linux-amd64.deb",
-      "bytes": 143364472
+      "nombre": "Pollo-Assistance-0.1.19-linux-amd64.deb",
+      "bytes": 143364948
     }
   }
 }
