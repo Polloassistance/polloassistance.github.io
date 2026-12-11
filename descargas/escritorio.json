@@ -1,8 +1,8 @@
 {
   "version": "0.1.21",
   "fecha": "2026-12-11",
-  "resumen": "Los comandos que solo miran (la hora, esperar, listar archivos…) ya no te piden permiso. Lo que cambia algo, sí.",
-  "resumen_en": "Read-only commands (the time, waiting, listing files…) no longer ask for permission. Anything that changes something still does.",
+  "resumen": "Subagentes: Razonamiento y Complejo pasan encargos a otras IAs a la vez y los ves en una fila con su panel lateral. Vienen activados (se apagan en Ajustes).",
+  "resumen_en": "Subagents: Reasoning and Complex hand tasks to other AIs at the same time, shown as a row with a side panel. On by default (turn off in Settings).",
   "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.21/",
   "archivos": {
     "windows": {
