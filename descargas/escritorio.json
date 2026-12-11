@@ -1,29 +1,29 @@
 {
-  "version": "0.1.20",
+  "version": "0.1.21",
   "fecha": "2026-12-11",
   "resumen": "Los comandos que solo miran (la hora, esperar, listar archivos…) ya no te piden permiso. Lo que cambia algo, sí.",
   "resumen_en": "Read-only commands (the time, waiting, listing files…) no longer ask for permission. Anything that changes something still does.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.20/",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.21/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.20.exe",
-      "bytes": 161086897
+      "nombre": "Pollo-Assistance-Setup-0.1.21.exe",
+      "bytes": 161088816
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.20-mac-arm64.zip",
-      "bytes": 172295503
+      "nombre": "Pollo-Assistance-0.1.21-mac-arm64.zip",
+      "bytes": 172297812
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.20-mac-x64.zip",
-      "bytes": 176496072
+      "nombre": "Pollo-Assistance-0.1.21-mac-x64.zip",
+      "bytes": 176498381
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.20-linux-x64.tar.gz",
-      "bytes": 168548681
+      "nombre": "Pollo-Assistance-0.1.21-linux-x64.tar.gz",
+      "bytes": 168551410
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.20-linux-amd64.deb",
-      "bytes": 143387536
+      "nombre": "Pollo-Assistance-0.1.21-linux-amd64.deb",
+      "bytes": 143381204
     }
   }
 }
