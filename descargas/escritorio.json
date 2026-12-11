@@ -1,29 +1,29 @@
 {
-  "version": "0.1.21",
+  "version": "0.1.22",
   "fecha": "2026-12-11",
-  "resumen": "Subagentes: Razonamiento y Complejo pasan encargos a otras IAs a la vez y los ves en una fila con su panel lateral. Vienen activados (se apagan en Ajustes).",
-  "resumen_en": "Subagents: Reasoning and Complex hand tasks to other AIs at the same time, shown as a row with a side panel. On by default (turn off in Settings).",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.21/",
+  "resumen": "Subagentes mejor afinados: el modelo ya no se confunde con el nombre de la herramienta, y ahora tiene un banco de pruebas (sandbox) para ensayar una herramienta sin ejecutarla.",
+  "resumen_en": "Better-tuned subagents: the model no longer gets the tool name wrong, and it now has a test bench (sandbox) to try a tool out without running it.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.22/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.21.exe",
-      "bytes": 161088816
+      "nombre": "Pollo-Assistance-Setup-0.1.22.exe",
+      "bytes": 161089116
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.21-mac-arm64.zip",
-      "bytes": 172297812
+      "nombre": "Pollo-Assistance-0.1.22-mac-arm64.zip",
+      "bytes": 172298172
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.21-mac-x64.zip",
-      "bytes": 176498381
+      "nombre": "Pollo-Assistance-0.1.22-mac-x64.zip",
+      "bytes": 176498741
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.21-linux-x64.tar.gz",
-      "bytes": 168551410
+      "nombre": "Pollo-Assistance-0.1.22-linux-x64.tar.gz",
+      "bytes": 168551872
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.21-linux-amd64.deb",
-      "bytes": 143381204
+      "nombre": "Pollo-Assistance-0.1.22-linux-amd64.deb",
+      "bytes": 143381416
     }
   }
 }
