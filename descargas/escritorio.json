@@ -1,29 +1,29 @@
 {
-  "version": "0.1.23",
-  "fecha": "2026-12-12",
-  "resumen": "Subagentes mejor afinados: el modelo ya no se confunde con el nombre de la herramienta, y ahora tiene un banco de pruebas (sandbox) para ensayar una herramienta sin ejecutarla.",
-  "resumen_en": "Better-tuned subagents: the model no longer gets the tool name wrong, and it now has a test bench (sandbox) to try a tool out without running it.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.23/",
+  "version": "0.1.24",
+  "fecha": "2026-12-14",
+  "resumen": "Mejoras internas y preparación de la próxima versión de Pollo Utility.",
+  "resumen_en": "Internal improvements and groundwork for the next version of Pollo Utility.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.24/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.23.exe",
-      "bytes": 161097781
+      "nombre": "Pollo-Assistance-Setup-0.1.24.exe",
+      "bytes": 161098497
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.23-mac-arm64.zip",
-      "bytes": 172306910
+      "nombre": "Pollo-Assistance-0.1.24-mac-arm64.zip",
+      "bytes": 172307918
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.23-mac-x64.zip",
-      "bytes": 176507479
+      "nombre": "Pollo-Assistance-0.1.24-mac-x64.zip",
+      "bytes": 176508487
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.23-linux-x64.tar.gz",
-      "bytes": 168560649
+      "nombre": "Pollo-Assistance-0.1.24-linux-x64.tar.gz",
+      "bytes": 168561018
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.23-linux-amd64.deb",
-      "bytes": 143384396
+      "nombre": "Pollo-Assistance-0.1.24-linux-amd64.deb",
+      "bytes": 143385572
     }
   }
 }
