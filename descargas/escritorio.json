@@ -1,29 +1,29 @@
 {
-  "version": "0.1.24",
-  "fecha": "2026-12-14",
-  "resumen": "Mejoras internas y preparación de la próxima versión de Pollo Utility.",
-  "resumen_en": "Internal improvements and groundwork for the next version of Pollo Utility.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.24/",
+  "version": "0.1.25",
+  "fecha": "2026-12-15",
+  "resumen": "Pollo Utility 3.0 para todos: modelos nuevos, ventana de contexto más grande y compactación que de verdad ahorra.",
+  "resumen_en": "Pollo Utility 3.0 for everyone: new models, a bigger context window and compaction that really saves tokens.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.25/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.24.exe",
-      "bytes": 161098497
+      "nombre": "Pollo-Assistance-Setup-0.1.25.exe",
+      "bytes": 161098452
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.24-mac-arm64.zip",
-      "bytes": 172307918
+      "nombre": "Pollo-Assistance-0.1.25-mac-arm64.zip",
+      "bytes": 172307893
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.24-mac-x64.zip",
-      "bytes": 176508487
+      "nombre": "Pollo-Assistance-0.1.25-mac-x64.zip",
+      "bytes": 176508462
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.24-linux-x64.tar.gz",
-      "bytes": 168561018
+      "nombre": "Pollo-Assistance-0.1.25-linux-x64.tar.gz",
+      "bytes": 168561400
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.24-linux-amd64.deb",
-      "bytes": 143385572
+      "nombre": "Pollo-Assistance-0.1.25-linux-amd64.deb",
+      "bytes": 143385504
     }
   }
 }
