@@ -1,29 +1,29 @@
 {
-  "version": "0.1.29",
+  "version": "0.1.30",
   "fecha": "2026-12-18",
-  "resumen": "Study en el chat: añade la skill Study y Pollo Utility Razonamiento o Complejo crea resúmenes, esquemas, tests, tarjetas, informes y resúmenes de audio de tus apuntes, en un panel a la derecha.",
-  "resumen_en": "Study in the chat: add the Study skill and Pollo Utility Reasoning or Complex creates summaries, outlines, tests, flashcards, reports and audio summaries of your notes, in a side panel.",
-  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.29/",
+  "resumen": "Inicio nuevo: la caja de escribir en el centro con una frase para ti y un pollo de píxeles que puedes arrastrar (se apaga o se cambia de tamaño en Ajustes). Además, Pollo te pregunta cómo te llamas para llamarte por tu nombre.",
+  "resumen_en": "New start screen: the message box in the centre with a phrase for you and a pixel chicken you can drag around (turn it off or resize it in Settings). Pollo also asks your name so it can call you by it.",
+  "base": "https://github.com/Polloassistance/polloassistance.github.io/releases/download/escritorio-v0.1.30/",
   "archivos": {
     "windows": {
-      "nombre": "Pollo-Assistance-Setup-0.1.29.exe",
-      "bytes": 161150186
+      "nombre": "Pollo-Assistance-Setup-0.1.30.exe",
+      "bytes": 161169812
     },
     "mac-arm64": {
-      "nombre": "Pollo-Assistance-0.1.29-mac-arm64.zip",
-      "bytes": 172374495
+      "nombre": "Pollo-Assistance-0.1.30-mac-arm64.zip",
+      "bytes": 172395406
     },
     "mac-x64": {
-      "nombre": "Pollo-Assistance-0.1.29-mac-x64.zip",
-      "bytes": 176575064
+      "nombre": "Pollo-Assistance-0.1.30-mac-x64.zip",
+      "bytes": 176595975
     },
     "linux": {
-      "nombre": "Pollo-Assistance-0.1.29-linux-x64.tar.gz",
-      "bytes": 168627807
+      "nombre": "Pollo-Assistance-0.1.30-linux-x64.tar.gz",
+      "bytes": 168648397
     },
     "linux-deb": {
-      "nombre": "Pollo-Assistance-0.1.29-linux-amd64.deb",
-      "bytes": 143434812
+      "nombre": "Pollo-Assistance-0.1.30-linux-amd64.deb",
+      "bytes": 143446584
     }
   }
 }
